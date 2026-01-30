@@ -1,0 +1,15 @@
+{
+  "name": "content-bank",
+  "version": "0.1.0",
+  "description": "CLI for managing content ideas, drafts, and publishing pipeline",
+  "main": "index.js",
+  "bin": {
+    "cb": "./bin/cb.js"
+  },
+  "scripts": {
+    "test": "node test.js"
+  },
+  "keywords": ["content", "ideas", "linkedin", "writing", "cli"],
+  "author": "molty-assistant",
+  "license": "MIT"
+}
